@@ -1386,6 +1386,25 @@
       "core_type": "forge",
       "core_version": "47.4.20",
       "mc_version": "1.20.1"
+    },
+    {
+      "id": 1074,
+      "name": "七七和小翔修仙世界0.3.377（非官方版）",
+      "version": "2.0",
+      "is_active": true,
+      "release_date": "2026-11-28",
+      "java_version": "25",
+      "total_mods": 170,
+      "support_author_url": "https://wj.qq.com/s2/28774590/ur7w/",
+      "description": "警告！该版本未经官方/广泛玩家测试，为MLSG手搓版，可能存在不稳定性。内置地图。",
+      "server_download_url": "QQXZ-2.0-Server.zip",
+      "client_download_url": "https://github.com/Mr-Leaves-Server-Group/ModPacks/releases/download/QQXZ/QQXZ-2.0-Client.zip",
+      "source_link": "https://bbsmc.net/modpack/qiqiandxiaoxiangxiuxian",
+      "minimal_spec": "⬆️性能R3K【6G】",
+      "recommend_spec": "⭐️至尊R5K【8G】",
+      "core_type": "forge",
+      "core_version": "47.4.23",
+      "mc_version": "1.20.1"
     }
   ]
 }
