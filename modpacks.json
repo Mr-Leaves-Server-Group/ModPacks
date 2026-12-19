@@ -1633,6 +1633,25 @@
       "core_type": "forge",
       "core_version": "47.4.6",
       "mc_version": "1.20.1"
+    },
+    {
+      "id": 1087,
+      "name": "魔之逆鳞",
+      "version": "0.6.9-alpha9",
+      "is_active": true,
+      "release_date": "2026-12-20",
+      "java_version": "17",
+      "total_mods": 318,
+      "support_author_url": "https://afdian.com/a/AFDXKBY",
+      "description": "一款基于高版本MC打造的沉浸式全魔改RPG整合包，以高速战斗革新与非线性剧情驱动为核心特色。通过深度的代码级魔改重构了战斗系统、生物生态与世界观架构，打造出由多个自定义冒险地图、100+自定义技能、鬼泣式战斗机动性与串联起章节维度的剧情文本组成的超大体量整合包。",
+      "server_download_url": "MZNL-0.6.9-alpha9-Server.zip",
+      "client_download_url": "https://github.com/Mr-Leaves-Server-Group/ModPacks/releases/download/MZNL/MZNL-0.6.9-alpha9-Client.zip",
+      "source_link": "https://bbsmc.net/modpack/mznl/versions",
+      "minimal_spec": "⬆️优享R3K【12G】",
+      "recommend_spec": "⭐️至尊R5K【16G】",
+      "core_type": "forge",
+      "core_version": "47.4.23",
+      "mc_version": "1.20.1"
     }
   ]
 }
