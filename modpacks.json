@@ -1614,6 +1614,25 @@
       "core_type": "forge",
       "core_version": "47.4.0",
       "mc_version": "1.20.1"
+    },
+    {
+      "id": 1086,
+      "name": "火影之旅",
+      "version": "3.0",
+      "is_active": true,
+      "release_date": "2026-12-20",
+      "java_version": "17",
+      "total_mods": 94,
+      "support_author_url": "https://bbsmc.net/user/eleaze",
+      "description": "忍术、尾兽、晓组织……这一切不再是荧幕里的幻想！《火影之旅》整合包，带你踏入真正的忍者世界。从下忍到火影，掌握血继限界，挑战传说中的强者。你准备好，书写属于自己的忍道了吗？",
+      "server_download_url": "HYZL-3.0-Server.zip",
+      "client_download_url": "https://github.com/Mr-Leaves-Server-Group/ModPacks/releases/download/HYZL/HYZL-3.0-Client.zip",
+      "source_link": "https://bbsmc.net/modpack/hyzl",
+      "minimal_spec": "⬆️优享R3K【6G】",
+      "recommend_spec": "⭐️至尊R5K【8G】",
+      "core_type": "forge",
+      "core_version": "47.4.6",
+      "mc_version": "1.20.1"
     }
   ]
 }
