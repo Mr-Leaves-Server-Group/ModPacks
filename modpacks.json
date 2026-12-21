@@ -1726,7 +1726,7 @@
       "minimal_spec": "✅特惠EPC【4G】",
       "recommend_spec": "⬆️优享R3K【6G】",
       "core_type": "forge",
-      "core_version": "36.1.0",
+      "core_version": "36.2.34",
       "mc_version": "1.16.5"
     },
     {
@@ -1757,7 +1757,7 @@
       "java_version": "17",
       "total_mods": 67,
       "support_author_url": "https://afdian.com/a/XSY123321",
-      "description": "MC版GTA，主要为搜打撤玩法，gta大世界，诡异题材的RPG整合包",
+      "description": "MLSG抢先版！移除了一个BCN模组以启动多人游戏！MC版GTA，主要为搜打撤玩法，gta大世界，诡异题材的RPG整合包",
       "server_download_url": "LYDCJ-0.6-Server.zip",
       "client_download_url": "https://github.com/Mr-Leaves-Server-Group/ModPacks/releases/download/LYDCJ/LYDCJ-0.6-Client.zip",
       "source_link": "https://space.bilibili.com/31322389",
