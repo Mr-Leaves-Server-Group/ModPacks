@@ -13,6 +13,8 @@
       "server_download_url": "MLMS-AI-1.0.0-Server.zip",
       "client_download_url": "https://github.com/Mr-Leaves-Server-Group/ModPacks/releases/download/MLMS/MLMS-AI-1.0.0-Client.zip",
       "source_link": "https://mlsg.mr-leaves.com/modpack/mlms-ai",
+      "minimal_spec": "⭐️至尊R5K【16G】",
+      "recommend_spec": "⭐️至尊R5K【16G】",
       "core_type": "none",
       "core_version": "",
       "mc_version": "26.3"
